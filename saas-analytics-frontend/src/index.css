@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom card */
+.card {
+  @apply bg-white shadow rounded-2xl p-4;
+}
+
+/* skeleton shimmer */
+.skeleton {
+  @apply animate-pulse bg-gray-200 rounded;
+}
